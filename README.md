@@ -8,7 +8,7 @@ A responsive website built with HTML, CSS & Tailwind CSS.
 
 
 ## 🔗 Live Demo
-[View Demo](لینک گیتهاب پیجت)
+[View Demo] https://fatemehnazari-dev.github.io/snapWeb/
 
 ## 📸 Screenshots
 <img width="1340" height="641" alt="image" src="https://github.com/user-attachments/assets/e22bb980-459e-4470-81d3-d025706791e7" />

@@ -5,14 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>سوپر اپلیکیشن اسنپ</title>
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
   </head>
   <body>
     <header>
-      <div id="banner">
-        <a href="#">
-          <img src="public/images/D-banner-1.jpg" alt="banner" />
-        </a>
-      </div>
       <div id="navbar">
         <div id="logo">
           <a href="#">
@@ -38,6 +34,7 @@
                     d="m19.5 8.25-7.5 7.5-7.5-7.5"
                   />
                 </svg>
+
                 <!-- <div id="drop--down">
                   <a href="">
                     <p>درخواست اسنپ</p>
@@ -141,7 +138,10 @@
             <input type="text" placeholder="09xxxxx6789" />
             <button>ارسال لینک</button>
           </form>
-          <button id="login">ورود به وب اپلیکیشن اسنپ</button>
+          <div class="text--btn">
+            <button class="login">ورود به وب اپلیکیشن اسنپ</button>
+            <button class="login">دانلود اپلیکیشن اسنپ</button>
+          </div>
         </div>
         <div id="herosection--img">
           <img src="public/images/applicationinsights-core-js.min.js" alt="" />
@@ -279,13 +279,14 @@
           <img src="public/images/slider/imageye___-_imgi_68_Food.jpg" alt="" />
         </a>
       </section>
-      <section id="featurbox">
-        <div class="featurbox__top">
-          <div class="featurbox__top__img">
-            <img src="public/images/featur/super-app.jpg" alt="" />
+      <!-- feature -->
+      <section id="feature">
+        <div class="feature__containt">
+          <div class="feature__containtImg">
+            <img src="public/images/featur/super-app.jpg" alt="#" />
           </div>
-          <div class="featurbox__top__text">
-            <h3>سوپر اپ اسنپ؛ پاسخی به تمام نیازها</h3>
+          <div class="feature__containtText">
+            <h2>سوپر اپ اسنپ؛ پاسخی به تمام نیازها</h2>
             <p>
               اسنپ، اولین تاکسی اینترنتی ایران، بعد از پنج سال فعالیت در حوزه‌ی
               تردد شهری، به یک سوپر‌اپ با خدمات متنوع تبدیل شد. سوپراپ اسنپ
@@ -293,43 +294,164 @@
               می‌توانید علاوه بر درخواست خودرو، موتور و وانت از خدمات متعددی از
               جمله سفارش غذا، پزشک و مشاور آنلاین، خرید از سوپرمارکت‌ها و
               فروشگاه‌ها، اسباب‌کشی، خرید بلیط (هواپیما، اتوبوس، قطار)، رزرو
-              هتل، پرداخت قبض و خرید شارژ استفاده کنید.
+              هتل، پرداخت قبض و خرید شارژ استفاده کنید
             </p>
           </div>
         </div>
-        <div class="featurbox_buttom">
-          <div class="buttom_card">
-            <img src="public/images/featur/210x190-fast.png" alt="" />
-            <p>سریع</p>
-            <p>
-              قرار گرفتن خدمات مختلف در یک پلت‌فرم به صرفه‌جویی در زمان کمک
-              می‌کند. سوپراپ اسنپ پاسخی سریع به نیازهای رومزه‌ی شماست
-            </p>
+        <div class="feature__items">
+          <div class="feature__card">
+            <div class="feature__cardImg">
+              <img
+                src="public/images/featur/imageye___-_imgi_37_210x190-easy.png"
+                alt=""
+              />
+            </div>
+            <div class="feature__cardText">
+              <p>اسان</p>
+              <p>
+                برای استفاده از هر کدام از خدمات سوپر‌اپ اسنپ کافی است وارد
+                اپلیکیشن اسنپ شوید و روی آیکون مورد نظر بزنید.
+              </p>
+            </div>
           </div>
-          <div class="buttom_card">
-            <img
-              src="public/images/featur/imageye___-_imgi_37_210x190-easy.png"
-              alt=""
-            />
-            <p>اسان</p>
-            <p>
-              برای استفاده از هر کدام از خدمات سوپر‌اپ اسنپ کافی است وارد
-              اپلیکیشن اسنپ شوید و روی آیکون مورد نظر بزنید.
-            </p>
+          <div class="feature__card">
+            <div class="feature__cardImg">
+              <img
+                src="public/images/featur/imageye___-_imgi_37_210x190-easy.png"
+                alt=""
+              />
+            </div>
+            <div class="feature__cardText">
+              <p>اسان</p>
+              <p>
+                برای استفاده از هر کدام از خدمات سوپر‌اپ اسنپ کافی است وارد
+                اپلیکیشن اسنپ شوید و روی آیکون مورد نظر بزنید.
+              </p>
+            </div>
           </div>
-          <div class="buttom_card">
-            <img
-              src="public/images/featur/imageye___-_imgi_39_210x190-eco.png"
-              alt=""
-            />
-            <p>به صرفه</p>
-            <p>
-              سوپراپ اسنپ علاوه بر زمان در هزینه‌های شما نیز صرفه‌جویی می‌کند تا
-              بهترین خدمات را با قیمتی منطقی دریافت کنید
-            </p>
+          <div class="feature__card">
+            <div class="feature__cardImg">
+              <img
+                src="public/images/featur/imageye___-_imgi_37_210x190-easy.png"
+                alt=""
+              />
+            </div>
+            <div class="feature__cardText">
+              <p>اسان</p>
+              <p>
+                برای استفاده از هر کدام از خدمات سوپر‌اپ اسنپ کافی است وارد
+                اپلیکیشن اسنپ شوید و روی آیکون مورد نظر بزنید.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- driver -->
+      <section id="driverBox">
+        <div class="driver__content">
+          <h2>در کمتر از ۱۰ دقیقه ثبت‌نام کنید و به ناوگان اسنپ بپیوندید.</h2>
+          <p>
+            بدون نیاز به مراجعه‌ی حضوری، از طریق این صفحه، تمام مراحل ثبت‌نام را
+            اینترنتی انجام دهید
+          </p>
+          <a href="">ثبت نام رانندگان</a>
+        </div>
+        <div class="driver__video">
+          <video controls>
+            <source src="public/videos/jazbranandeh1.mp4" />
+          </video>
+        </div>
+        <div class="driver__cardBox">
+          <div class="driver__card">
+            <div class="driver__cardImg">
+              <img src="public/images/driver/180x100-hour.png" alt="" />
+            </div>
+            <div class="driver__cardText">
+              <p>ساعت کاری دلخواه</p>
+              <p>
+                فعالیت در ناوگان اسنپ محدودیت زمانی ندارد و می‌توانید فعالیت خود
+                را در هر ساعت از شبانه‌روز و متناسب با برنامه‌ی زندگی‌تان
+                شخصی‌سازی کنید.
+              </p>
+            </div>
+          </div>
+          <div class="driver__card">
+            <div class="driver__cardImg">
+              <img src="public/images/driver/180x100-hour.png" alt="" />
+            </div>
+            <div class="driver__cardText">
+              <p>ساعت کاری دلخواه</p>
+              <p>
+                فعالیت در ناوگان اسنپ محدودیت زمانی ندارد و می‌توانید فعالیت خود
+                را در هر ساعت از شبانه‌روز و متناسب با برنامه‌ی زندگی‌تان
+                شخصی‌سازی کنید.
+              </p>
+            </div>
+          </div>
+          <div class="driver__card">
+            <div class="driver__cardImg">
+              <img src="public/images/driver/180x100-hour.png" alt="" />
+            </div>
+            <div class="driver__cardText">
+              <p>درآمد تضمینی + پاداش‌های ماهانه و هفتگی</p>
+              <p>
+                ا فعالیت در ناوگان اسنپ، علاوه بر کسب درآمد مستمر و امکان تسویه
+                در لحظه می‌توانید با شرکت در طرح‌های تشویقی مختلف، درآمد خود را
+                افزایش دهید.
+              </p>
+            </div>
+          </div>
+          <div class="driver__card">
+            <div class="driver__cardImg">
+              <img src="public/images/driver/180x100-hour.png" alt="" />
+            </div>
+            <div class="driver__cardText">
+              <p>مزایا و خدمات باشگاه رانندگان</p>
+              <p>
+                در باشگاه رانندگان اسنپ می‌توانید از تسهیلات و خدمات متنوعی از
+                جمله خدمات خودرویی، خدمات درمانی و همچنین خدمات رفاهی و آموزشی
+                بهره‌مند شوید.
+              </p>
+            </div>
+          </div>
+          <div class="driver__card">
+            <div class="driver__cardImg">
+              <img src="public/images/driver/180x100-hour.png" alt="" />
+            </div>
+            <div class="driver__cardText">
+              <p>مزایا و خدمات باشگاه رانندگان</p>
+              <p>
+                در باشگاه رانندگان اسنپ می‌توانید از تسهیلات و خدمات متنوعی از
+                جمله خدمات خودرویی، خدمات درمانی و همچنین خدمات رفاهی و آموزشی
+                بهره‌مند شوید.
+              </p>
+            </div>
           </div>
         </div>
       </section>
     </main>
+    <footer>
+      <div id="footer__links">
+        <a href="#">فرصت‌های شغلی</a>
+        <a href="#">بلاگ</a>
+        <a href="#">شرایط و قوانین</a>
+        <a href="#">پنل سازمانی</a>
+        <a href="#">سوالات متداول</a>
+        <a href="#">باشگاه رانندگان</a>
+        <a href="#">کدتخفیف اسنپ</a>
+      </div>
+      <div id="footer__svg">
+        <img src="public/images/footer/Linkedin.svg" alt="" />
+        <img src="public/images/footer/Telegram.svg" alt="" />
+        <img src="public/images/footer/Twitter.svg" alt="" />
+        <img src="public/images/footer/Youtube.svg" alt="" />
+        <img src="public/images/footer/Instagram.svg" alt="" />
+      </div>
+      <div id="footer__namad">
+        <div class="footer__namadBox">2</div>
+        <div class="footer__namadBox">2</div>
+        <div class="footer__namadBox">2</div>
+      </div>
+    </footer>
   </body>
 </html>

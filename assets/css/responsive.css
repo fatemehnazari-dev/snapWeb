@@ -1,0 +1,78 @@
+/* herosection */
+@media only screen and (max-width: 1024px) {
+    #navbar{
+        flex-direction: row-reverse;
+        width: 100%;
+    }
+    #navitems{
+        /* flex-direction: column;
+        position: fixed;
+        background-color: white;
+        top: 0;
+        right: 0;
+        width: 70%;
+        height: 100%; */
+        display: none;
+    }
+  #herosection--img img {
+    display: none;
+  }
+  #herosection--text {
+    width: 100%;
+    padding: 1rem;
+  }
+  #herosection--text p {
+    font-size: 15px;
+    padding-bottom: 2rem;
+  }
+  #herosection--text h1 {
+    font-size: 30px;
+    font-weight: bolder;
+    padding-bottom: 0.5rem;
+  }
+  .text--btn button:nth-child(1) {
+    display: none;
+  }
+  .text--btn button:nth-child(2) {
+    display: block;
+  }
+  #herosection--form {
+    display: none;
+  }
+  #download__container {
+    display: none;
+  }
+  .card__text p {
+    display: none;
+  }
+  .items__card {
+    flex-direction: column;
+    padding: 0.5rem;
+  }
+  .card__text h3 {
+    font-size: medium;
+  }
+  #ads__container img {
+    width: 95%;
+    margin: 2rem 1rem;
+  }
+  .feature__containt {
+    flex-direction: column;
+  }
+  .feature__containtImg img {
+    /* width: 90% ; */
+  }
+  .feature__containtText p,
+  h2 {
+    width: 100%;
+    padding: 1rem;
+  }
+  .feature__items {
+    flex-direction: column;
+    width: 90%;
+    margin: 0 auto;
+  }
+  .driver__cardBox {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
